@@ -28,7 +28,7 @@
 ## Project Files 
 - Excel Dashboard(.xlsx) 
 - Dashboard Report(.pdf)
-- Dashboard Preview(.png) 
+
 ---
 ## Objective 
 To analyze FMCG sales data and present meaningful business insight through an interactive
