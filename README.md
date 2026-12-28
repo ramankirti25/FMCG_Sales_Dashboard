@@ -5,7 +5,7 @@
 ---
 ## 🖼️ Dashboard Preview
 
-![Amazon India Sales Dashboard](https://github.com/ramankirti25/Amazon_Excel_Dashbord/blob/main/Amazon.PNG)
+![FMCG_Sales_Dashboard](https://github.com/ramankirti25/FMCG_Sales_Dashboard/blob/main/Fmcg.PNG)
 
 ## 🛠️ Tools & Features Used
 - Microsoft Excel 
@@ -32,8 +32,14 @@
 ## 🎛️Project Files 
 - Excel Dashboard(.xlsx) 
 - Dashboard Report(.pdf)
+- Fmcg(.png)
 
 ---
 ## 🚀 Objective 
 To analyze FMCG sales data and present meaningful business insight through an interactive
 Excel Dashboard.
+
+## 👩‍💻 Author
+
+**Kirti Raman**
+
