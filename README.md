@@ -5,6 +5,7 @@
 ---
 ## 🖼️ Dashboard Preview
 
+![Amazon India Sales Dashboard](https://github.com/ramankirti25/Amazon_Excel_Dashbord/blob/main/Amazon.PNG)
 
 ## 🛠️ Tools & Features Used
 - Microsoft Excel 
